@@ -1,0 +1,25 @@
+# Report Developer/Maintainer Issue
+
+## General
+
+- [Refactoring](https://github.com/coldrye-java/junit-testing/issues/new?template=refactoring.md&labels=general,technical+debt&projects=coldrye-java/junit-testing/9&milestone=triage-new-refactorings&title=refactoring:general:)
+
+## junit-testing
+
+- [Refactoring](https://github.com/coldrye-java/junit-testing/issues/new?template=refactoring.md&labels=component:junit-testing,technical+debt&projects=coldrye-java/junit-testing/9&milestone=triage-new-refactorings&title=refactoring:junit-testing:)
+
+## junit-common
+
+- [Refactoring](https://github.com/coldrye-java/junit-testing/issues/new?template=refactoring.md&labels=component:junit-common,technical+debt&projects=coldrye-java/junit-testing/9&milestone=triage-new-refactorings&title=refactoring:junit-common:)
+
+## junit-testing-common
+
+- [Refactoring](https://github.com/coldrye-java/junit-testing/issues/new?template=refactoring.md&labels=component:junit-testing-common,technical+debt&projects=coldrye-java/junit-testing/9&milestone=triage-new-refactorings&title=refactoring:junit-testing-common:)
+
+## file-assertions
+
+- [Refactoring](https://github.com/coldrye-java/junit-testing/issues/new?template=refactoring.md&labels=component:file-assertions,technical+debt&projects=coldrye-java/junit-testing/9&milestone=triage-new-refactorings&title=refactoring:file-assertions:)
+
+## junit-env-extension
+
+- [Refactoring](https://github.com/coldrye-java/junit-testing/issues/new?template=refactoring.md&labels=component:junit-env-extension,technical+debt&projects=coldrye-java/junit-testing/9&milestone=triage-new-refactorings&title=refactoring:junit-env-extension:)
