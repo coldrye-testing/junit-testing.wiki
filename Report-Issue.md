@@ -2,9 +2,9 @@
 
 ## General
 
-- [Question](https://github.com/coldrye-java/junit-testing/issues/new?template=question.md&labels=question&milestone=triage-new-questions)
-- [Bug Report](https://github.com/coldrye-java/junit-testing/issues/new?template=bug.md&labels=bug,PR+appreciated&milestone=triage-new-bugs)
-- [Feature Request](https://github.com/coldrye-java/junit-testing/issues/new?template=feature.md&labels=feature,PR+appreciated&milestone=triage-new-features)
+- [Question](https://github.com/coldrye-java/junit-testing/issues/new?template=question.md&labels=general,question&milestone=triage-new-questions)
+- [Bug Report](https://github.com/coldrye-java/junit-testing/issues/new?template=bug.md&labels=general,bug,PR+appreciated&milestone=triage-new-bugs)
+- [Feature Request](https://github.com/coldrye-java/junit-testing/issues/new?template=feature.md&labels=general,feature,PR+appreciated&milestone=triage-new-features)
 
 ## junit-common
 
