@@ -11,6 +11,7 @@
 ## junit-common
 
 - [Refactoring](https://github.com/coldrye-java/junit-testing/issues/new?template=refactoring.md&labels=component:junit-common,technical+debt&projects=coldrye-java/junit-testing/9&milestone=triage-new-refactorings&title=refactoring:junit-common:)
+- [Release](https://github.com/coldrye-java/junit-testing/issues/new?template=refactoring.md&labels=component:junit-common,release-planned&projects=coldrye-java/junit-testing/13&title=release:junit-common:)
 
 ## junit-testing-common
 
