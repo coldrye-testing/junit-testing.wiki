@@ -7,6 +7,7 @@
 ## junit-testing
 
 - [Refactoring](https://github.com/coldrye-java/junit-testing/issues/new?template=refactoring.md&labels=component:junit-testing,technical+debt&projects=coldrye-java/junit-testing/9&milestone=triage-new-refactorings&body=&title=refactoring:junit-testing:)
+- [Release](https://github.com/coldrye-java/junit-testing/issues/new?template=release.md&labels=component:junit-testing,release-planned&projects=coldrye-java/junit-testing/13&title=release:junit-testing:)
 
 ## junit-common
 
